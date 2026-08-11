@@ -1,0 +1,39 @@
+[
+ {
+ "readme": "This is a template for daily meal tracking with nutritional information. Each meal entry includes key nutritional metrics and notes for customization.",
+ "date": "YYYY-MM-DD",
+ "day":"Day",
+ "meal": "Breakfast",
+ "id": "shortname",
+ "name": "Meal Name / Key Ingredients", 
+"kcal": 0,
+ "saturatedFat": 0.0,
+ "solubleFiber": 7.5,
+ "waterContent": 250,
+ "fiber": 0.0,
+ "notes": "Gen by Gem: Custom notes regarding specific ingredients or soluble fiber contributions."
+ },
+ {
+ "date": "YYYY-MM-DD", 
+"meal": "Lunch",
+ "id": "shortname",
+ "name": "Meal Name / Key Ingredients",
+ "kcal": 0,
+ "saturatedFat": 0.0,
+ "solubleFiber": 7.5,
+ "waterContent": 250,
+ "fiber": 0.0,
+ "notes": "Gen by Gem: Custom notes regarding specific ingredients or soluble fiber contributions."
+ },
+ {
+ "date": "YYYY-MM-DD", 
+"meal": "Dinner", "id": "shortname",
+ "name": "Meal Name / Key Ingredients",
+ "kcal": 0,
+ "saturatedFat": 0.0,
+ "solubleFiber": 7.5,
+ "waterContent": 250,
+ "fiber": 0.0,
+ "notes": "Gen by Gem: Custom notes regarding specific ingredients or soluble fiber contributions." 
+}
+ ]
